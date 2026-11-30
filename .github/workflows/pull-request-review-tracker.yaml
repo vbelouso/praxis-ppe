@@ -44,7 +44,7 @@ permissions: {}
 
 jobs:
   track:
-    uses: praxis-proxy/conventions/.github/workflows/pr-review-tracker.yaml@13eaa03339ce872434489fd8e02c30d6f0a1d7e4 # unreleased, after v0.5.0
+    uses: praxis-proxy/conventions/.github/workflows/pr-review-tracker.yaml@53b5b86750e905e4899d1c2a2781dc917fe13ab5 # unreleased, after v0.5.0
     with:
       # On a schedule these resolve to a live run with both opt-ins on. On a
       # dispatch they resolve to whatever was checked, so the toggles in the
